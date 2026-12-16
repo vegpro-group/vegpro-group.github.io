@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- EDIT: browser tab title and search summary -->
+<title>VP Group · From source to shelf</title>
+<meta name="description" content="VP Group is an international agribusiness supplying fresh produce and cut flowers to customers worldwide.">
+<link rel="icon" href="images/logo.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-theme="overview">
+
+<!-- ICON LIBRARY (used by the highlight cards; no need to edit) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+    <symbol id="i-people" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M16.5 14.5c2.5.2 4.3 2 5 4.5"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21v-9"/><path d="M12 12c0-4 3-7 8-7 0 5-3 7-8 7z"/><path d="M12 14c0-3-2.5-5.5-7-5.5 0 4 2.5 5.5 7 5.5z"/></symbol>
+    <symbol id="i-land" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7l6-3 6 3 6-3v13l-6 3-6-3-6 3z"/><path d="M9 4v13M15 7v13"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c0-8 6-14 14-14 0 8-6 14-14 14z"/><path d="M5 19l7-7"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5l9-4.5 9 4.5v9l-9 4.5-9-4.5z"/><path d="M3 7.5l9 4.5 9-4.5M12 12v9"/></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V9l9-5 9 5v12"/><path d="M7 21v-7h10v7M7 17h10"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+    <symbol id="i-drop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s7 7.5 7 12a7 7 0 0 1-14 0c0-4.5 7-12 7-12z"/></symbol>
+    <symbol id="i-meal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18a9 9 0 0 1-18 0z"/><path d="M8 8c0-2 2-2 2-4M13 8c0-2 2-2 2-4"/></symbol>
+    <symbol id="i-tree" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22v-6"/><path d="M12 16a6 6 0 0 0 4-10.5A5 5 0 0 0 7.5 6 5.5 5.5 0 0 0 12 16z"/></symbol>
+    <symbol id="i-badge" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+  </defs>
+</svg>
+
+<!-- ================= HEADER ================= -->
+<header class="topbar">
+  <div class="shell">
+    <a class="logo" href="#overview"><img src="images/logo.png" alt="VP Group, Growing in Harmony"></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#overview" data-for="overview">Overview</a>
+      <a href="#vegetables" data-for="vegetables">Vegetables</a>
+      <a href="#avocados" data-for="avocados">Avocados</a>
+      <a href="#berries" data-for="berries">Berries</a>
+    </nav>
+  </div>
+</header>
+
+<main class="shell">
+
+<!-- =====================================================
+     PART 1: GROUP OVERVIEW
+     ===================================================== -->
+<section id="overview" data-theme="overview">
+
+  <!-- HERO. ICONS: images/icon-vegetables.svg, icon-avocados.svg, icon-berries.svg, icon-flowers.png -->
+  <div class="tile hero">
+    <div>
+      <h1>From source to shelf.</h1>
+      <p>VP Group is an international agribusiness operating in seven countries, supplying fresh produce and cut flowers to customers around the world.</p>
+    </div>
+    <div class="orbs" aria-hidden="true">
+      <div class="orb">
+        <img src="images/icon-vegetables.svg" alt="">
+        <span>Vegetables</span>
+      </div>
+      <div class="orb">
+        <img src="images/icon-avocados.svg" alt="">
+        <span>Avocados</span>
+      </div>
+      <div class="orb">
+        <img src="images/icon-berries.svg" alt="">
+        <span>Berries</span>
+      </div>
+      <div class="orb">
+        <img src="images/icon-flowers.png" alt="">
+        <span>Cut flowers</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- AT A GLANCE -->
+  <div class="block reveal">
+    <div class="head">
+      <h2>VP Group at a glance</h2>
+      <p>Founded in Kenya in 1979. Chaired by Bharat Patel, with Umang Patel as Group Managing Director.</p>
+    </div>
+    <div class="grid g4 stats">
+      <div class="tile stat"><span class="corner"><svg><use href="#i-calendar"/></svg></span><div class="num">47</div><div class="label">years in business</div></div>
+      <div class="tile stat"><span class="corner"><svg><use href="#i-people"/></svg></span><div class="num">18,000+</div><div class="label">employees</div></div>
+      <div class="tile stat"><span class="corner"><svg><use href="#i-sprout"/></svg></span><div class="num">5,000+</div><div class="label">smallholder farmers</div></div>
+      <div class="tile stat"><span class="corner"><svg><use href="#i-land"/></svg></span><div class="num">2,100+ ha</div><div class="label">land base</div></div>
+    </div>
+  </div>
+
+  <!-- WHAT WE DO -->
+  <div class="block reveal">
+    <div class="head">
+      <h2>What we do</h2>
+      <p>VP's principal activities cover fresh produce, cut flowers and freight. This is reflected in the Group's structure, which is split into three companies.</p>
+    </div>
+    <div class="grid g3">
+      <!-- IMAGE: images/vegpro.jpg -->
+      <article class="tile biz lift">
+        <img src="images/vegpro.jpg" alt="Aerial view of Vegpro farmland">
+        <div class="body"><span class="tag">Fresh produce</span><h3>Vegpro Kenya Ltd</h3><p>Vegetables, avocados and berries from our own farms and registered outgrowers.</p></div>
+      </article>
+      <!-- IMAGE: images/flowers.jpg -->
+      <article class="tile biz lift">
+        <img src="images/flowers.jpg" alt="Our Nanyuki farm with Mount Kenya behind it">
+        <div class="body"><span class="tag">Cut flowers</span><h3>Kongoni River Farm Ltd</h3><p>Roses, spray roses, alstroemeria and summer flowers from farms in Kenya and Ethiopia.</p></div>
+      </article>
+      <!-- IMAGE: images/logistics.jpg -->
+      <article class="tile biz lift">
+        <img src="images/logistics.jpg" alt="Air cargo being loaded onto an aircraft">
+        <div class="body"><span class="tag">Freight</span><h3>Freightwings Ltd</h3><p>Our RA3-approved airfreight hub at JKIA, keeping the cold chain unbroken.</p></div>
+      </article>
+    </div>
+
+    <!-- IMAGE: images/marketing.jpg -->
+    <div class="tile mkt">
+      <img src="images/marketing.jpg" alt="Map showing our head office in Kenya and our marketing companies in the UK, the Netherlands and Dubai">
+      <div class="body">
+        <h3>Our marketing and distribution companies</h3>
+        <p>Close to our customers, bringing our produce and flowers to market.</p>
+        <div class="list">
+          <div><b>Provenance Partners Ltd</b><span>Supplying fresh and prepared vegetables to the UK</span></div>
+          <div><b>MM Flowers Ltd</b><span>Supplying flowers in the UK and EU</span></div>
+          <div><b>Fresh Flow BV</b><span>Avocado marketing, based in the Netherlands</span></div>
+          <div><b>Fresh Exchange</b><span>Supplying flowers in the Middle East</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ONE COMPANY, EVERY STEP -->
+  <div class="block reveal">
+    <div class="head">
+      <h2>One company, every step</h2>
+      <p>From the field to the customer, every stage is handled within the Group.</p>
+    </div>
+    <div class="grid g4">
+      <div class="tile step"><div class="n">1</div><h3>Grow</h3><p>Our own farms, working alongside thousands of smallholder partners.</p></div>
+      <div class="tile step"><div class="n">2</div><h3>Pack</h3><p>Certified packhouses in Kenya, close to our farms.</p></div>
+      <div class="tile step"><div class="n">3</div><h3>Ship</h3><p>Our own freight forwarder at Jomo Kenyatta International Airport.</p></div>
+      <div class="tile step"><div class="n">4</div><h3>Supply</h3><p>Our marketing and distribution companies, close to our customers.</p></div>
+    </div>
+  </div>
+
+  <!-- SUSTAINABILITY -->
+  <div class="block reveal">
+    <div class="head">
+      <h2>Growing in harmony</h2>
+      <p>Our ESG strategy focuses on climate resilience, water, biodiversity and the communities around our farms.</p>
+    </div>
+    <div class="grid g4 stats">
+      <div class="tile stat"><span class="corner"><svg><use href="#i-bolt"/></svg></span><div class="num">95%</div><div class="label">green energy from solar and geothermal</div></div>
+      <div class="tile stat"><span class="corner"><svg><use href="#i-sun"/></svg></span><div class="num">890,000</div><div class="label">kWh generated from solar each year</div></div>
+      <div class="tile stat"><span class="corner"><svg><use href="#i-drop"/></svg></span><div class="num">1M m³</div><div class="label">water storage capacity</div></div>
+      <div class="tile stat"><span class="corner"><svg><use href="#i-meal"/></svg></span><div class="num">1M+</div><div class="label">free school lunches each year</div></div>
+    </div>
+    <div class="grid g2" style="margin-top:16px">
+      <!-- IMAGE: images/sustainability.jpg -->
+      <div class="tile photo"><img src="images/sustainability.jpg" alt="Solar panels on one of our farms"><span class="caption">Solar power on our farms</span></div>
+      <div class="tile">
+        <h3>Accreditations</h3>
+        <p>Independently certified for food safety, ethical trade and good agricultural practice.</p>
+        <div class="chips"><span>Fairtrade</span><span>GLOBALG.A.P.</span><span>BRCGS</span><span>SMETA</span><span>GRASP</span><span>SPRING</span><span>MPS</span><span>OHAS</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================
+     PART 2: OUR FRESH PRODUCE
+     ===================================================== -->
+<div class="block reveal">
+  <div class="head">
+    <h2>Our fresh produce</h2>
+    <p>Vegetables, avocados and berries, grown and packed in East Africa for customers worldwide.</p>
+  </div>
+</div>
+
+<!-- ---------- VEGETABLES ---------- -->
+<section id="vegetables" class="part part-veg" data-theme="vegetables">
+  <div class="part-head">
+    <div class="tile intro">
+      <img class="icon" src="images/icon-vegetables.svg" alt="">
+      <h2>Vegetables</h2>
+      <p>The journey of VP Group started with exporting fresh produce 47 years ago. Today, our production base covers over 1,600 hectares, split across several locations to mitigate risk.</p>
+    </div>
+    <!-- IMAGE: images/vegetables.jpg -->
+    <div class="tile photo"><img src="images/vegetables.jpg" alt="Prepared vegetable trays being packed"></div>
+  </div>
+
+  <div class="grid g5 stats">
+    <div class="tile stat"><span class="corner"><svg><use href="#i-land"/></svg></span><div class="num">1,600+ ha</div><div class="label">land base</div></div>
+    <div class="tile stat"><span class="corner"><svg><use href="#i-people"/></svg></span><div class="num">5,000+</div><div class="label">employees</div></div>
+    <div class="tile stat"><span class="corner"><svg><use href="#i-sprout"/></svg></span><div class="num">5,000+</div><div class="label">registered outgrowers</div></div>
+    <div class="tile stat"><span class="corner"><svg><use href="#i-leaf"/></svg></span><div class="num">30+</div><div class="label">varieties grown</div></div>
+    <div class="tile stat"><span class="corner"><svg><use href="#i-building"/></svg></span><div class="num">44,000 ft²</div><div class="label">of packhouse space in Kenya</div></div>
+  </div>
+
+  <h4>Our products</h4>
+  <p>Everything from simple single-ingredient trays to prepared stir-fries with up to 10 ingredients.</p>
+  <div class="grid g3">
+    <div class="tile feature lift">
+      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8-4.3-4.1 5.9-.9z"/></svg></div>
+      <h3>Premium</h3><p>Top-quality fresh vegetables, graded and packed to each customer's specification.</p>
+    </div>
+    <div class="tile feature lift">
+      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="12" rx="3"/><path d="M7 7V5h10v2"/></svg></div>
+      <h3>Prepared</h3><p>Washed, trimmed and ready to use, from single-ingredient trays to mixed packs.</p>
+    </div>
+    <div class="tile feature lift">
+      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18a9 9 0 0 1-18 0z"/><path d="M8 8c0-2 2-2 2-4M13 8c0-2 2-2 2-4"/></svg></div>
+      <h3>Stir-fries</h3><p>Ready-to-cook stir-fry mixes with up to 10 ingredients.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ---------- AVOCADOS ---------- -->
+<section id="avocados" class="part part-avo" data-theme="avocados">
+  <div class="part-head">
+    <div class="tile intro">
+      <img class="icon" src="images/icon-avocados.svg" alt="">
+      <h2>Avocados</h2>
+      <p>Hass and Fuerte from our own orchards and certified outgrowers in Kenya and Tanzania, with supply throughout the year.</p>
+    </div>
+    <!-- IMAGE: images/avocados.jpg -->
+    <div class="tile photo"><img src="images/avocados.jpg" alt="Avocados ripening on the branch"></div>
+  </div>
+
+  <div class="grid g3 stats">
+    <div class="tile stat"><span class="corner"><svg><use href="#i-land"/></svg></span><div class="num">200 ha</div><div class="label">planted with avocado</div></div>
+    <div class="tile stat"><span class="corner"><svg><use href="#i-badge"/></svg></span><div class="num">1,000+</div><div class="label">certified outgrowers</div></div>
+    <div class="tile stat"><span class="corner"><svg><use href="#i-calendar"/></svg></span><div class="num">12</div><div class="label">months of supply</div></div>
+  </div>
+
+  <h4>Harvest calendar</h4>
+  <p>Kenya supplies from February to October, and Tanzania from October to May.</p>
+  <div class="grid">
+    <div class="tile">
+      <div class="cal">
+        <div></div>
+        <div class="m">Jan</div><div class="m">Feb</div><div class="m">Mar</div><div class="m">Apr</div><div class="m">May</div><div class="m">Jun</div><div class="m">Jul</div><div class="m">Aug</div><div class="m">Sep</div><div class="m">Oct</div><div class="m">Nov</div><div class="m">Dec</div>
+        <div style="grid-row:2"><b>Kenya</b> Fuerte</div>
+        <div class="track" style="grid-row:2"></div>
+        <div class="bar" style="grid-row:2;grid-column:3/7;background:#B5CC6E;color:#24391A">Feb – May</div>
+        <div style="grid-row:3"><b>Kenya</b> Hass</div>
+        <div class="track" style="grid-row:3"></div>
+        <div class="bar" style="grid-row:3;grid-column:5/12;background:#2F3E1E;color:#fff">Apr – Oct</div>
+        <div style="grid-row:4"><b>Tanzania</b> both</div>
+        <div class="track" style="grid-row:4"></div>
+        <div class="bar" style="grid-row:4;grid-column:2/7;background:#8A6033;color:#fff">Oct – May</div>
+        <div class="bar" style="grid-row:4;grid-column:11/14;background:#8A6033"></div>
+      </div>
+    </div>
+  </div>
+
+  <h4>Why our avocados</h4>
+  <p>Grown, packed and shipped by one company.</p>
+  <div class="grid g3">
+    <div class="tile feature lift">
+      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+      <h3>Fresh</h3><p>Harvested and processed within 12 hours.</p>
+    </div>
+    <div class="tile feature lift">
+      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+      <h3>Certified</h3><p>Packed in BRC AA+, SMETA and GLOBALG.A.P. certified facilities.</p>
+    </div>
+    <div class="tile feature lift">
+      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 17l2 3h14l2-3"/><path d="M5 17V10h14v7"/><path d="M9 10V6h6v4"/></svg></div>
+      <h3>Ready for sea freight</h3><p>Direct container loading from our packhouse.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ---------- BERRIES ---------- -->
+<section id="berries" class="part part-berry" data-theme="berries">
+  <div class="part-head">
+    <div class="tile intro">
+      <img class="icon" src="images/icon-berries.svg" alt="">
+      <h2>Berries</h2>
+      <p>Berries are the newest addition to VP's fresh produce range. We grow blueberries, strawberries and raspberries in Kenya, where the climate allows production all year round, giving customers a reliable supply in every month.</p>
+    </div>
+    <!-- IMAGES: images/blueberries.jpg, strawberries.jpg, raspberries.jpg -->
+    <div class="mosaic">
+      <img src="images/blueberries.jpg" alt="Blueberries on the bush">
+      <img src="images/strawberries.jpg" alt="Strawberries on the plant">
+      <img src="images/raspberries.jpg" alt="Raspberries on the cane">
+    </div>
+  </div>
+
+  <div class="grid g2 stats">
+    <div class="tile stat"><span class="corner"><svg><use href="#i-land"/></svg></span><div class="num">30+ ha</div><div class="label">planted with berries</div></div>
+    <div class="tile stat"><span class="corner"><svg><use href="#i-calendar"/></svg></span><div class="num">12</div><div class="label">months of supply, with year-round production in Kenya</div></div>
+  </div>
+
+  <h4>Our berries</h4>
+  <p>Picked at peak ripeness, chilled quickly and packed to each customer's specification.</p>
+  <div class="grid g3">
+    <div class="tile product lift"><img src="images/blueberries-close.jpg" alt="Blueberries"><div class="body"><h3>Blueberries</h3><p>Firm, sweet and full of flavour, with the natural bloom that shows freshness.</p></div></div>
+    <div class="tile product lift"><img src="images/strawberries-close.jpg" alt="Strawberries"><div class="body"><h3>Strawberries</h3><p>Bright, juicy and fragrant, picked when fully coloured for the best taste.</p></div></div>
+    <div class="tile product lift"><img src="images/raspberries-close.jpg" alt="Raspberries"><div class="body"><h3>Raspberries</h3><p>Delicate and sweet, handled with care from the cane to the punnet.</p></div></div>
+  </div>
+
+  <h4>Why our berries</h4>
+  <p>Grown, packed, shipped and marketed by one group.</p>
+  <div class="grid g3">
+    <div class="tile feature lift">
+      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div>
+      <h3>Year-round supply</h3><p>Reliable, year-round availability of Kenyan-grown blueberries, raspberries and strawberries to meet the needs of our international customers.</p>
+    </div>
+    <div class="tile feature lift">
+      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 7l14 10M19 7L5 17"/></svg></div>
+      <h3>Unbroken cold chain</h3><p>Temperature-controlled handling from harvest to destination, preserving freshness, quality and shelf life throughout the journey.</p>
+    </div>
+    <div class="tile feature lift">
+      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+      <h3>Quality you can rely on</h3><p>Careful cultivation, harvesting and handling practices to ensure consistent quality and meet international market expectations.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT BANNER ================= -->
+<div class="banner">
+  <a href="https://www.vegpro-group.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>www.vegpro-group.com</a>
+  <a href="mailto:talktous@vegpro-group.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 7l9 6 9-6"/></svg>talktous@vegpro-group.com</a>
+</div>
+</main>
+
+<!-- ================= SCROLL EFFECTS (no need to edit) ================= -->
+<script>
+(function () {
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var links = document.querySelectorAll('.nav a');
+  var parts = ['overview', 'vegetables', 'avocados', 'berries'].map(function (id) { return document.getElementById(id); });
+
+  // Highlight the menu item and change the page colour for the part in view
+  function onScroll() {
+    var y = window.innerHeight * 0.4, current = 'overview';
+    parts.forEach(function (p) { if (p.getBoundingClientRect().top <= y) current = p.id; });
+    if (document.body.getAttribute('data-theme') !== current) document.body.setAttribute('data-theme', current);
+    links.forEach(function (a) { a.classList.toggle('active', a.getAttribute('data-for') === current); });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  // Menu and logo links scroll smoothly to their part
+  document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      var t = document.getElementById(a.getAttribute('href').slice(1));
+      if (!t) return;
+      e.preventDefault();
+      t.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+      try { history.replaceState(null, '', a.getAttribute('href')); } catch (err) {}
+    });
+  });
+
+  // Fade sections in as they scroll into view
+  var items = document.querySelectorAll('.reveal');
+  if (reduce || !('IntersectionObserver' in window)) { items.forEach(function (el) { el.classList.add('in'); }); return; }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.1 });
+  items.forEach(function (el) { io.observe(el); });
+})();
+</script>
+</body>
+</html>

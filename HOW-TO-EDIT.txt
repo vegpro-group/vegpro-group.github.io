@@ -1,0 +1,80 @@
+VP GROUP BROCHURE: HOW TO EDIT
+==============================
+
+The page has two parts:
+  PART 1: GROUP OVERVIEW   (at a glance, our businesses, one company every
+                            step, growing in harmony)
+  PART 2: OUR FRESH PRODUCE (vegetables, avocados, berries)
+Each is clearly marked inside index.html. The menu at the top jumps to
+Overview, Vegetables, Avocados and Berries.
+
+Files
+-----
+index.html   All the words.
+styles.css   The look. Colours for each part are under "THEMES" at the top.
+images/      All the photos, with plain names:
+
+  logo.png            Logo in the header
+  vegpro.jpg          Vegpro Kenya Ltd card (aerial view)
+  flowers.jpg         Kongoni River Farm Ltd card (Nanyuki farm)
+  logistics.jpg       Freightwings Ltd card
+  marketing.jpg       Marketing companies card (map of locations)
+  sustainability.jpg  "Growing in harmony" photo (solar panels)
+  vegetables.jpg      Vegetables photo (packing trays)
+  avocados.jpg        Avocados photo
+  strawberries.jpg    Berries: strawberries
+  raspberries.jpg     Berries: raspberries
+  blueberries.jpg     Berries: blueberries
+
+  icon-vegetables.svg Vegetables icon (top circles and vegetables heading)
+  icon-avocados.svg   Avocados icon (top circles and avocados heading)
+  icon-berries.svg    Berries icon (top circles and berries heading)
+  icon-flowers.png    Cut flowers icon (top circles)
+
+Icons can be swapped the same way: replace the file, keeping its name.
+(An SVG icon must be replaced with an SVG, a PNG with a PNG, or change the
+file ending in index.html to match.)
+
+Change a photo
+--------------
+Save the new photo with EXACTLY the same name and replace the old file.
+Landscape photos work best, with the subject near the middle. Around
+1600 px wide and under 500 KB keeps the page fast.
+
+Change text
+-----------
+Find the words in index.html and type over them. Change only the words
+between the tags, never the < > tags themselves.
+
+Highlight cards all look like this:
+  <div class="tile stat"><div class="num">1,600 ha</div><div class="label">land base</div></div>
+Change the number and the label. Copy a whole line to add a card.
+
+The small icon in each card's corner is chosen by a line like
+  <use href="#i-people"/>
+Available icons: i-calendar, i-people, i-sprout, i-land, i-leaf, i-box,
+i-building, i-sun, i-bolt, i-drop, i-meal, i-tree, i-badge.
+
+Linking to one part
+-------------------
+  your-site-address/#vegetables
+  your-site-address/#avocados
+  your-site-address/#berries
+
+
+HOSTING FOR FREE
+================
+GitHub Pages (edit online, recommended)
+1. Create a free account at github.com.
+2. Create a new PUBLIC repository, for example "vp-group".
+3. "Add file" > "Upload files": drag in index.html, styles.css and the
+   images folder. "Commit changes".
+4. Settings > Pages > Branch "main", folder "/ (root)" > Save.
+   Live in a few minutes at https://<username>.github.io/vp-group/
+To edit: open a file on GitHub, click the pencil icon, change it,
+"Commit changes". To swap a photo: open images, "Add file" >
+"Upload files", upload a file with the same name.
+
+Netlify Drop (fastest)
+Drag this folder onto app.netlify.com/drop and create a free account
+straight away (unclaimed sites are deleted after an hour).
