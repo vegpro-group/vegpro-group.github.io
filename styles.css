@@ -186,9 +186,10 @@ p { margin: 0; text-wrap: pretty; }
 @media (max-width: 460px) { .mkt .list { grid-template-columns: 1fr; } }
 
 /* Berries photo mosaic + product photo tiles */
-.mosaic { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 12px; min-height: 360px; }
-.mosaic img { width: 100%; height: 100%; object-fit: cover; border-radius: var(--radius); box-shadow: var(--shadow); }
-.mosaic img:first-child { grid-row: span 2; }
+.mosaic { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: minmax(0, 1.15fr) minmax(0, 1fr); gap: 12px; height: 420px; }
+.mosaic img { width: 100%; height: 100%; min-height: 0; object-fit: cover; border-radius: var(--radius); box-shadow: var(--shadow); }
+.mosaic img:first-child { grid-column: span 2; }
+@media (max-width: 860px) { .mosaic { height: auto; grid-template-rows: 200px 150px; } }
 .product { padding: 0; }
 .product img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
 .product .body { padding: 20px 24px 24px; }
