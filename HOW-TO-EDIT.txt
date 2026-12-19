@@ -18,13 +18,15 @@ images/      All the photos, with plain names:
   vegpro.jpg          Vegpro Kenya Ltd card (aerial view)
   flowers.jpg         Kongoni River Farm Ltd card (Nanyuki farm)
   logistics.jpg       Freightwings Ltd card
-  marketing.jpg       Marketing companies card (map of locations)
+  map.svg             "Six countries" map. It is a text file: open it on GitHub,
+                      click the pencil, and change the words in the labels
+                      near the bottom (e.g. "Farms", "Fresh Flow BV").
   sustainability.jpg  "Growing in harmony" photo (solar panels)
   vegetables.jpg      Vegetables photo (packing trays)
   avocados.jpg        Avocados photo
-  strawberries.jpg    Berries: strawberries
-  raspberries.jpg     Berries: raspberries
-  blueberries.jpg     Berries: blueberries
+  blueberries.jpg     Blueberries: top photo (on the bush)
+  blueberries-close.jpg Blueberries: lower photo (close-up)
+  (strawberries.jpg, raspberries.jpg, marketing.jpg are no longer used)
 
   icon-vegetables.svg Vegetables icon (top circles and vegetables heading)
   icon-avocados.svg   Avocados icon (top circles and avocados heading)
