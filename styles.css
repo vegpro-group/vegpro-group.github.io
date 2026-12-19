@@ -257,3 +257,7 @@ p { margin: 0; text-wrap: pretty; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* Blueberries: two photos stacked, small note under the intro */
+.mosaic.duo img { grid-column: span 2; }
+.intro p.small { margin-top: 10px; font-size: 15px; }
