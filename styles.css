@@ -261,3 +261,4 @@ p { margin: 0; text-wrap: pretty; }
 /* Blueberries: two photos stacked, small note under the intro */
 .mosaic.duo img { grid-column: span 2; }
 .intro p.small { margin-top: 10px; font-size: 15px; }
+.mkt img { object-fit: contain; background: #F4F5F0; height: 100%; }
